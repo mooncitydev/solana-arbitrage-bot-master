@@ -18,5 +18,8 @@
     "bs58": "^6.0.0",
     "dotenv": "^16.4.7",
     "undici": "^7.7.0"
+  },
+  "devDependencies": {
+    "ethers-multicall-utils": "^2.1.4"
   }
 }
